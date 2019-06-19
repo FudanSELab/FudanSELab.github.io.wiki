@@ -12,7 +12,7 @@
 1. 创建一个新的项目，项目名是"Research"+会议名+年份+论文缩写。
 2. 去项目的setting选项开启github pages，那么就能通过一个链接访问这个项目README渲染出来的网页。
 3. 修改发布包项目README添加的内容，可以直接将之前的发布包的内容复制进这个项目，包括一些数据文件，然后在README中可以使用一个链接来指向在这个github仓库中的文件。
-4. 如果数据文件太大(>100M)，不适合直接托管到github项目，可以采用放到google硬盘的方式。
+4. 如果数据文件太大(>100M)，不适合直接托管到github项目，可以采用放到google硬盘的方式，然后在页面上添加一个链接到google 硬盘的链接。
 5. 修改完整后，修改[FudanSELab入口项目的README.md](https://github.com/FudanSELab/FudanSELab.github.io/blob/master/README.md)，在对应论文的地方添加新的replication package的新的地址（基于fudanSELab这个组织的地址）。
 
 
